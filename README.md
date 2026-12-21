@@ -83,7 +83,7 @@ Memory, window size, a server to join on launch, Java arguments, auto updates an
 
 ## Install
 
-1. Download **Everlauncher-Setup-**Everlauncher-Setup.exe**lt;version**Everlauncher-Setup.exe**gt;.exe** from the [latest release](https://github.com/everlongi/everclient/releases/latest).
+1. Download **Everlauncher-Setup-&lt;version&gt;.exe** from the [latest release](https://github.com/everlongi/everclient/releases/latest).
 2. Run it. Windows may show a SmartScreen warning: click **More info**, then **Run anyway**.
 3. Sign in with your **Microsoft account**. You need to own Minecraft Java Edition.
 4. Press **Play**.
