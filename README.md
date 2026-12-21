@@ -11,7 +11,7 @@
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-1f1f23?style=for-the-badge&logo=windows&logoColor=white)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21%20to%201.21.11-1f1f23?style=for-the-badge)
 
-<a href="https://github.com/everlongi/everclient/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-ffffff?style=for-the-badge&logo=windows&logoColor=000000" height="44" alt="Download for Windows"></a>
+<a href="https://github.com/everlongi/everclient/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-111114?style=for-the-badge&logo=windows&logoColor=ffffff" height="44" alt="Download for Windows"></a>
 
 <br><br>
 
